@@ -84,11 +84,3 @@ Sou apaixonado por tecnologia e desenvolvimento de software. Atualmente, estou c
 * 🔐 **[Senha Python](https://github.com/kayoxshenderson-droid/Senha_python)** — Prática de manipulação e validação de dados.
 
 ---
-
-### 🎯 Atualmente
-
-🎓 Cursando **Ciência da Computação na FIAP**  
-🐍 Aprofundando meus conhecimentos em **Python**  
-📚 Estudando **Algoritmos, Estruturas de Dados e SQL**  
-🤖 Explorando **IA, Machine Learning e Análise de Dados**  
-💼 **Em busca do meu primeiro estágio em tecnologia**
