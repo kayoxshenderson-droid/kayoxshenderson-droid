@@ -135,8 +135,8 @@ API REST que encurta links e mostra cliques por dia, visitantes únicos, origem 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kayoxshenderson-droid&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="Estatísticas do GitHub"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kayoxshenderson-droid&layout=compact&theme=radical&hide_border=true&langs_count=6&locale=pt-br" alt="Linguagens mais usadas"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kayoxshenderson-droid&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&v=1" alt="Estatísticas do GitHub"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kayoxshenderson-droid&layout=compact&theme=radical&hide_border=true&langs_count=8&v=1" alt="Linguagens mais usadas"/>
 
 <img src="https://streak-stats.demolab.com/?user=kayoxshenderson-droid&theme=radical&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
 
