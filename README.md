@@ -16,7 +16,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Concluí o 1º ano de **Ciência da Computação na FIAP** (conclusão prevista em 2029) e tenho formação técnica em **Finanças pela Etec de Jandira**. Gosto de construir projetos que resolvem problemas reais: já fiz um assistente com IA generativa (RAG), análises estatísticas com dados públicos e um sistema de cadastro com banco de dados.
+Concluí o 1º ano de **Ciência da Computação na FIAP** (conclusão prevista em 2029) e tenho formação técnica em **Finanças pela ETEC Prefeito Braz Paschoalin**. Gosto de construir projetos que resolvem problemas reais: já fiz um assistente com IA generativa (RAG), análises estatísticas com dados públicos e um sistema de cadastro com banco de dados.
 
 - 🤖 **Interesses:** Inteligência Artificial, Machine Learning, Análise de Dados e Desenvolvimento de Software
 - 🧪 **Boas práticas:** código modular, testes automatizados e documentação em todos os projetos
