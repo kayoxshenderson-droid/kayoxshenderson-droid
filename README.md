@@ -1,21 +1,19 @@
 # Olá, eu sou o Kayo Henderson!
 
-🎓 **Estudante de Ciência da Computação na FIAP** | 🐍 **Focado em Python** | 📍 **São Paulo, Brasil**
+🎓 **Estudante de Ciência da Computação na FIAP** | 🐍 **Python · SQL · Análise de Dados** | 📍 **São Paulo, Brasil**
 
-Sou apaixonado por tecnologia e desenvolvimento de software. Atualmente, estou construindo minha base em programação, lógica e desenvolvimento através de projetos acadêmicos e pessoais. 🚀
+Concluí o 1º ano de Ciência da Computação na FIAP e tenho formação técnica em Finanças pela Etec de Jandira. Gosto de construir projetos que resolvem problemas reais: já fiz um assistente com IA generativa (RAG), análises estatísticas com dados públicos e um sistema de cadastro com banco de dados.
 
-🔎 **Em busca do meu primeiro estágio na área de tecnologia.**
+🔎 **Em busca do meu primeiro estágio em desenvolvimento de software, dados ou inteligência artificial.**
 
 ---
 
 ### 🚀 Sobre mim
 
-* 🎓 **Formação:** Ciência da Computação — FIAP
-* 🐍 **Foco:** Python, lógica de programação e algoritmos
-* 🤖 **Interesses:** Inteligência Artificial, Machine Learning e Análise de Dados
-* 📚 **Estudos:** Python, Git, SQL, Algoritmos e Estruturas de Dados
-* 💼 **Objetivo:** Conquistar meu primeiro estágio e desenvolver experiência prática
-* 📫 **LinkedIn:** [Conecte-se comigo](https://www.linkedin.com/in/kayo-henderson-864697382/)
+* 🎓 **Formação:** Ciência da Computação — FIAP (conclusão prevista em 2029) · Técnico em Finanças — Etec de Jandira
+* 🤖 **Interesses:** Inteligência Artificial, Machine Learning, Análise de Dados e Desenvolvimento de Software
+* 📫 **LinkedIn:** [linkedin.com/in/kayohenderson](https://www.linkedin.com/in/kayohenderson)
+* ✉️ **E-mail:** kayoxshenderson@gmail.com
 
 ---
 
@@ -24,41 +22,34 @@ Sou apaixonado por tecnologia e desenvolvimento de software. Atualmente, estou c
 <div align="left">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
-🐍 **Python:** lógica, condicionais, loops, funções, listas, estruturas de dados, manipulação de dados e algoritmos.
+* **Linguagens:** Python, SQL (SQLite)
+* **Dados e estatística:** Pandas, NumPy, Matplotlib, Seaborn, SciPy, statsmodels, scikit-learn
+* **IA generativa:** LangChain, RAG, ChromaDB, Sentence Transformers, Gradio
+* **Fundamentos:** algoritmos, estruturas de dados (listas encadeadas, ordenação, Big-O), testes automatizados
+
+---
+
+### 📂 Projetos em destaque
+
+* 🤖 **[CitizenTech — Assistente de Mobilidade Urbana com IA](https://github.com/kayoxshenderson-droid/gs-prompt_IA)** — Assistente com RAG que responde dúvidas sobre transporte público com base em documentos municipais e cita a fonte de cada resposta. Banco vetorial ChromaDB, agente com chamada de ferramentas, guardrails, interface em Gradio e avaliação com RAGAS. *Global Solution FIAP 2026, em grupo.*
+* 🗂️ **[Mini-CRM de Leads](https://github.com/kayoxshenderson-droid/Mini-CRM)** — Sistema de linha de comando para cadastrar, buscar e exportar leads, organizado em MVC. Persistência migrada de JSON para SQLite, com e-mail único garantido pelo banco e consultas parametrizadas. *Projeto pessoal.*
+* 📊 **[Análise de Qualidade do Ar nos EUA](https://github.com/kayoxshenderson-droid/gs-modelagem_linear)** — Análise estatística de dados reais da EPA: testes de hipótese, correlação, regressão linear simples e múltipla e regressão logística. *Global Solution FIAP 2026.*
+* ⚡ **[Simulador de Economia de Energia](https://github.com/kayoxshenderson-droid/gs-energia-renovavel)** — Compara o chuveiro elétrico com aquecedor solar e placas fotovoltaicas: investimento, tempo de retorno, VPL e CO₂ evitado. 18 testes automatizados. *Global Solution FIAP 2026.*
+* 🔗 **[Citizen Assist AI — Estruturas de Dados](https://github.com/kayoxshenderson-droid/gs-Data_Structures)** — CRUD com lista encadeada implementada do zero, busca linear, ordenação com Bubble Sort e análise de complexidade Big-O. *Global Solution FIAP 2026.*
 
 ---
 
 ### 📊 Estatísticas do GitHub
-
-**🔥 Sequência de contribuições**
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=kayoxshenderson-droid&theme=radical&hide_border=true)
-
-</div>
-
-**🏆 Conquistas no GitHub**
-
-<div align="center">
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=kayoxshenderson-droid&theme=radical&no-frame=true&no-bg=true&column=4&margin-w=10&v=1)
-
-</div>
-
-**📈 Atividade no GitHub**
-
-<div align="center">
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kayoxshenderson-droid&theme=react-dark&hide_border=true&area=true&v=1)
-
-</div>
-
-**🐍 Contribuições**
 
 <div align="center">
 
@@ -66,21 +57,3 @@ Sou apaixonado por tecnologia e desenvolvimento de software. Atualmente, estou c
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kayoxshenderson-droid&layout=compact&theme=radical&hide_border=true&langs_count=8&v=1)
 
 </div>
----
-
-### 📂 Projetos em destaque
-
-**🎓 Projetos Acadêmicos — FIAP**
-
-* 🌎 **[Global Solution Andre](https://github.com/kayoxshenderson-droid/global_solution_andre1)** — Projeto acadêmico desenvolvido durante uma Global Solution.
-* 🌎 **[Global Solution Jorge](https://github.com/kayoxshenderson-droid/global_Solution_Jorge)** — Projeto desenvolvido em equipe durante a graduação.
-* 🧪 **[Sprint 2 — Protótipo](https://github.com/kayoxshenderson-droid/Sprint2-Prototipo)** — Projeto desenvolvido durante uma Sprint da FIAP.
-
-**🧩 Exercícios e Projetos**
-
-* 🧮 **[Calculadora](https://github.com/kayoxshenderson-droid/Calculadora)** — Prática de lógica e operações matemáticas.
-* 🗺️ **[Caça ao Tesouro](https://github.com/kayoxshenderson-droid/Ca-a_Tesouro)** — Exercício de lógica e estruturas condicionais.
-* ✊ **[Pedra, Papel e Tesoura](https://github.com/kayoxshenderson-droid/Jogo_papel_tesoura)** — Jogo desenvolvido em Python.
-* 🔐 **[Senha Python](https://github.com/kayoxshenderson-droid/Senha_python)** — Prática de manipulação e validação de dados.
-
----
